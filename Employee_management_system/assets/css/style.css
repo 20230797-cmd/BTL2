@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary-green: #15803d; /* green-700 */
+    --bg-light: #f9fafb;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-light);
+}
+
+/* Tùy chỉnh thanh cuộn (Scrollbar) */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--primary-green);
+    border-radius: 10px;
+}
+
+/* Các lớp bổ trợ cho Dashboard */
+.sidebar-active {
+    background-color: #f0fdf4; /* green-50 */
+    color: var(--primary-green);
+    font-weight: 600;
+}
+
+.card-shadow {
+    box-shadow: 0 4px 20px -5px rgba(0, 0, 0, 0.05);
+}
+
+.login-card {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+}
+
+/* Hiệu ứng chuyển động */
+.transition-standard {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
